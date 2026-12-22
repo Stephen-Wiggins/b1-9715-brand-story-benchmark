@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300">
+  <rect width="520" height="300" rx="14" fill="#0f172a"/>
+  <g stroke="#334155" stroke-width="1.5">
+    <line x1="60" y1="30" x2="60" y2="270"/><line x1="140" y1="30" x2="140" y2="270"/><line x1="220" y1="30" x2="220" y2="270"/>
+    <line x1="300" y1="30" x2="300" y2="270"/><line x1="380" y1="30" x2="380" y2="270"/><line x1="460" y1="30" x2="460" y2="270"/>
+  </g>
+  <path d="M40 210 C120 190, 170 90, 260 120 S390 190, 480 80" fill="none" stroke="#60a5fa" stroke-width="4"/>
+  <circle cx="90" cy="196" r="8" fill="#1d4ed8" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="260" cy="120" r="8" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="440" cy="108" r="8" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+  <text x="64" y="255" fill="#cbd5e1" font-family="sans-serif" font-size="13">1998 Gotland Loom  →  2015 Indigo Vat  →  2026 Textile Passport</text>
+</svg>

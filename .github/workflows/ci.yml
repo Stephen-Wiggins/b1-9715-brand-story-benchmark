@@ -1,0 +1,29 @@
+name: CI Verify B1-9715
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: 03_reference_solution/package-lock.json
+      - name: Install dependencies
+        working-directory: 03_reference_solution
+        run: npm ci
+      - name: Ensure Playwright Chromium
+        working-directory: 03_reference_solution
+        run: npx playwright install chromium
+      - name: Typecheck and production build
+        working-directory: 03_reference_solution
+        run: npx tsc --noEmit && npm run build
+      - name: Run 36-point Playwright rubric
+        working-directory: 03_reference_solution
+        run: node ../04_rubric/evaluate.mjs

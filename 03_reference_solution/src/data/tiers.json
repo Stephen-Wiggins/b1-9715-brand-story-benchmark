@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sample",
+    "nameZh": "Studio 样布试织",
+    "nameEn": "Studio Swatch Run",
+    "priceCny": 1100,
+    "featured": false,
+    "descZh": "30 米以内手摇试样 · 植物染小样卡 · 溯源二维码档案",
+    "descEn": "Up to 30m handloom trial · Dye cards · Traceability ID"
+  },
+  {
+    "id": "capsule",
+    "nameZh": "Boutique 季度胶囊",
+    "nameEn": "Boutique Capsule Line",
+    "priceCny": 3400,
+    "featured": true,
+    "descZh": "180 米小批量定制 · 双工坊联名吊牌 · 田野影像素材授权",
+    "descEn": "Up to 180m capsule run · Co-branded tags · Field lookbook"
+  },
+  {
+    "id": "maison",
+    "nameZh": "Maison 旗舰馆藏合作",
+    "nameEn": "Maison Flagship Edition",
+    "priceCny": 6900,
+    "featured": false,
+    "descZh": "专属纱线支数开发 · 零废水染缸配额 · 线下快闪陈列支援",
+    "descEn": "Custom yarn count · Closed-loop dye vat · Pop-up curation"
+  }
+]

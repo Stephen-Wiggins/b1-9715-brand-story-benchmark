@@ -1,0 +1,122 @@
+[
+  {
+    "id": "NL-01",
+    "craft": "Weaving",
+    "origin": "Nordic",
+    "trace": "LOT-1998-GOTLAND-WARP",
+    "titleZh": "1998 首台哥特兰木织机修复记",
+    "titleEn": "1998 Gotland Birch Loom",
+    "noteZh": "在旧谷仓修复八踏板桦木织机，确立双经纬张力标准。",
+    "noteEn": "Restored an 8-treadle birch loom in an old coastal barn."
+  },
+  {
+    "id": "NL-02",
+    "craft": "Weaving",
+    "origin": "Kyoto",
+    "trace": "LOT-2004-NISHIJIN-REED",
+    "titleZh": "京都西阵竹筘高密织幅实验",
+    "titleEn": "Kyoto Bamboo Reed Trial",
+    "noteZh": "引入手工劈制竹筘，降低生麻纱线断裂率 34%。",
+    "noteEn": "Hand-split bamboo reeds cut warp breakage by 34%."
+  },
+  {
+    "id": "NL-03",
+    "craft": "Weaving",
+    "origin": "Nordic",
+    "trace": "LOT-2012-HERRINGBONE",
+    "titleZh": "无漂白人字呢防风结构定型",
+    "titleEn": "Unbleached Herringbone Weave",
+    "noteZh": "利用高捻度纬纱形成自然防泼水微织构。",
+    "noteEn": "High-twist weft geometry engineered for wind resistance."
+  },
+  {
+    "id": "NL-04",
+    "craft": "Dyeing",
+    "origin": "Kyoto",
+    "trace": "LOT-2015-INDIGO-VAT4",
+    "titleZh": "自然发酵蓼蓝草木灰建缸笔记",
+    "titleEn": "Fermented Indigo Sukumo Vat",
+    "noteZh": "连续 90 天木灰碱度监测，零化学还原剂浸染。",
+    "noteEn": "90-day fermented indigo vat tuned with wood-ash lye."
+  },
+  {
+    "id": "NL-05",
+    "craft": "Dyeing",
+    "origin": "Nordic",
+    "trace": "LOT-2017-ALDER-BARK",
+    "titleZh": "桦树皮与赤杨果暖赭色提取",
+    "titleEn": "Birch & Alder Bark Sienna",
+    "noteZh": "收集冬剪林木树皮煮染出耐晒暖褐基底色。",
+    "noteEn": "Windfall alder cones steeped for sun-fast warm sienna."
+  },
+  {
+    "id": "NL-06",
+    "craft": "Dyeing",
+    "origin": "Kyoto",
+    "trace": "LOT-2019-RAINWATER",
+    "titleZh": "雨水循环染坊微滤闭环上线",
+    "titleEn": "Closed-Loop Rainwater Dye",
+    "noteZh": "屋顶雨水收集与生物砂滤池使水耗降至行业 1/5。",
+    "noteEn": "Roof rainwater harvesting and sand filtration cut water 80%."
+  },
+  {
+    "id": "NL-07",
+    "craft": "Fieldwork",
+    "origin": "Nordic",
+    "trace": "LOT-2020-MERINO-FLOCK",
+    "titleZh": "高地美利奴牧场冬季剪毛档案",
+    "titleEn": "Highland Merino Winter Clip",
+    "noteZh": "逐牧群登记放牧海拔与细度，单批直纺免混杂。",
+    "noteEn": "Single-flock traceability tracking elevation and micron count."
+  },
+  {
+    "id": "NL-08",
+    "craft": "Fieldwork",
+    "origin": "Kyoto",
+    "trace": "LOT-2021-FLAX-DEWRET",
+    "titleZh": "晨露沤麻场三十六日轮作记录",
+    "titleEn": "36-Day Dew Retting Flax",
+    "noteZh": "放弃酸碱脱胶，依托天然露水与菌群软化茎皮。",
+    "noteEn": "Natural morning dew retting replacing caustic fiber scouring."
+  },
+  {
+    "id": "NL-09",
+    "craft": "Fieldwork",
+    "origin": "Nordic",
+    "trace": "LOT-2022-COAST-HEMP",
+    "titleZh": "波罗的海盐风大麻试验田收成",
+    "titleEn": "Coastal Salt-Wind Hemp",
+    "noteZh": "耐盐碱轮作纤维韧性提升 22%，适配重磅帆布。",
+    "noteEn": "Rotational hemp crop yielding 22% higher tensile strength."
+  },
+  {
+    "id": "NL-10",
+    "craft": "Atelier",
+    "origin": "Nordic",
+    "trace": "LOT-2023-REPAIR-KIT",
+    "titleZh": "终身修补工坊与织补线轴计划",
+    "titleEn": "Lifetime Mending Spool",
+    "noteZh": "每件成衣随附同缸号备份纱线与手写修补卡。",
+    "noteEn": "Every garment ships with matching vat-numbered repair yarn."
+  },
+  {
+    "id": "NL-11",
+    "craft": "Atelier",
+    "origin": "Kyoto",
+    "trace": "LOT-2024-ZERO-OFFCUT",
+    "titleZh": "零边角余料拼接家居毯系列",
+    "titleEn": "Zero-Offcut Patchwork Throw",
+    "noteZh": "裁剪边料按色温重组，实现 99.4% 胚布利用率。",
+    "noteEn": "Cutting-room offcuts pieced for 99.4% mill fabric yield."
+  },
+  {
+    "id": "NL-12",
+    "craft": "Atelier",
+    "origin": "Nordic",
+    "trace": "LOT-2026-ARCHIVE-PASS",
+    "titleZh": "数字织物护照与溯源开放日",
+    "titleEn": "Open Textile Passport 2026",
+    "noteZh": "公开每米织物的染缸温湿度曲线与工匠署名。",
+    "noteEn": "Public ledger of dye vat telemetry and weaver signatures."
+  }
+]

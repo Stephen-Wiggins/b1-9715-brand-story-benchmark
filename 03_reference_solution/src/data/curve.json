@@ -1,0 +1,42 @@
+[
+  {
+    "period": "P1",
+    "yieldFactor": 0.18
+  },
+  {
+    "period": "P2",
+    "yieldFactor": 0.36
+  },
+  {
+    "period": "P3",
+    "yieldFactor": 0.54
+  },
+  {
+    "period": "P4",
+    "yieldFactor": 0.72
+  },
+  {
+    "period": "P5",
+    "yieldFactor": 0.9
+  },
+  {
+    "period": "P6",
+    "yieldFactor": 1.08
+  },
+  {
+    "period": "P7",
+    "yieldFactor": 1.26
+  },
+  {
+    "period": "P8",
+    "yieldFactor": 1.44
+  },
+  {
+    "period": "P9",
+    "yieldFactor": 1.62
+  },
+  {
+    "period": "P10",
+    "yieldFactor": 1.8
+  }
+]
