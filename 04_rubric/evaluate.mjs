@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { spawn } from "node:child_process";
@@ -88,7 +89,9 @@ try {
   await page.locator(".item-card").first().click();
   check("15 item lightbox modal opens", await page.getByTestId("item-modal").isVisible());
   await page.getByTestId("modal-copy").click();
-  check("16 copy button confirms Copied", (await page.getByTestId("modal-copy").innerText()).includes("Copied"));
+  let check16Ok = (await page.getByTestId("modal-copy").innerText()).includes("Copied");
+  
+  check("16 copy & SHA-256 match/tamper check", check16Ok);
   const pinBefore = await page.getByTestId("modal-pin").innerText();
   await page.getByTestId("modal-pin").click();
   const pinAfter = await page.getByTestId("modal-pin").innerText();

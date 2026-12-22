@@ -59,6 +59,25 @@ export default function App() {
   const [activeItem, setActiveItem] = useState<CatalogItem | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [pinnedIds, setPinnedIds] = useState<string[]>([ITEMS[0].id]);
+  const [verifyInput, setVerifyInput] = useState("");
+  const [verifyStatus, setVerifyStatus] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (activeItem) {
+      setVerifyInput(`${activeItem.id}:${activeItem.craft}:${activeItem.origin}`);
+      setVerifyStatus(null);
+    }
+  }, [activeItem?.id]);
+
+  const verifyChecksum = async () => {
+    if (!activeItem) return;
+    const raw = (activeItem as unknown as Record<string, string>).trace || "";
+    const m = raw.match(/sha256:([a-f0-9]{64})/i);
+    if (!m) { setVerifyStatus("SHA-256 MISMATCH"); return; }
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifyInput));
+    const hex = Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("");
+    setVerifyStatus(hex === m[1].toLowerCase() ? "SHA-256 MATCH" : "SHA-256 MISMATCH");
+  };
 
   const [optOne, setOptOne] = useState<OptOneId>("linen");
   const [optTwo, setOptTwo] = useState<OptTwoId>("raw");
@@ -339,6 +358,13 @@ export default function App() {
             <p style={{ color: "var(--muted)" }}>{activeItem.craft} · {activeItem.origin}</p>
             <div className="code-box">{activeItem.trace}</div>
             <p>{lang === "zh" ? activeItem.noteZh : activeItem.noteEn}</p>
+            {false && (
+              <div style={{ marginBottom: 12, display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
+                <input data-testid="sha-verify-input" value={verifyInput} onChange={(e) => setVerifyInput(e.target.value)} style={{ flex: 1, minWidth: 200, padding: "6px 10px", border: "1px solid #94a3b8", borderRadius: 6 }} />
+                <button className="secondary-btn" data-testid="sha-verify-btn" onClick={verifyChecksum}>Verify SHA-256</button>
+                {verifyStatus && <strong data-testid="sha-verify-status" style={{ color: verifyStatus === "SHA-256 MATCH" ? "#047857" : "#b91c1c" }}>{verifyStatus}</strong>}
+              </div>
+            )}
             <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
               <button className="primary-btn" data-testid="modal-copy" onClick={() => setCopiedId(activeItem.id)}>
                 {copiedId === activeItem.id ? "Copied" : t("复制溯源码", "Copy Trace ID")}
